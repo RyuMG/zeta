@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Zeta 대화 설정",
+  "version": "1.2",
+  "description": "오른쪽 클릭으로 글씨 크기와 설명(지문) 표시를 설정합니다.",
+  "permissions": ["storage"],
+  "content_scripts": [
+    {
+      "matches": ["https://frame.pingpong.ai/*"],
+      "all_frames": true,
+      "js": ["content.js"]
+    },
+    {
+      "matches": ["https://zeta-ai.io/*"],
+      "js": ["page.js"]
+    }
+  ]
+}
